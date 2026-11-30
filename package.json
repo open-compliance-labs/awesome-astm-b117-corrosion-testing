@@ -1,0 +1,19 @@
+{
+  "name": "awesome-astm-b117-corrosion-testing",
+  "version": "1.0.0",
+  "description": "Open MIT engineering reference, machine-readable ASTM B117-19 / ISO 9227 NSS chamber parameters, and zero-dependency daily salt spray log validator.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate-b117-log.mjs"
+  },
+  "keywords": [
+    "astm-b117",
+    "iso-9227",
+    "salt-spray",
+    "corrosion-testing",
+    "materials-science",
+    "coatings-qa",
+    "astm-d610"
+  ]
+}

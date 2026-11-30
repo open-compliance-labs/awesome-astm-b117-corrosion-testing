@@ -1,0 +1,107 @@
+{
+  "standard": "ASTM B117-19 / ISO 9227:2022 (NSS)",
+  "title": "Standard Practice for Operating Salt Spray (Fog) Apparatus \u2014 Neutral Salt Spray",
+  "note": "Comparative accelerated screening standard; does not directly predict outdoor service life.",
+  "controlled_parameters": {
+    "solution_concentration_nacl_pct_mass": {
+      "target": 5.0,
+      "min": 4.0,
+      "max": 6.0,
+      "water_grade": "ASTM D1193 Type IV"
+    },
+    "exposure_zone_temp_c": {
+      "target": 35.0,
+      "min": 33.9,
+      "max": 36.1,
+      "iso9227_min": 33.0,
+      "iso9227_max": 37.0
+    },
+    "saturator_tower_temp_c": {
+      "typical_12psi": 46.0,
+      "typical_14psi": 47.0,
+      "typical_16psi": 48.0,
+      "typical_18psi": 49.0
+    },
+    "collected_fallout_ml_per_hr_per_80cm2": {
+      "min": 1.0,
+      "max": 2.0,
+      "min_collection_hours": 16
+    },
+    "collected_solution_ph_at_25c": {
+      "min": 6.5,
+      "max": 7.2
+    },
+    "specimen_inclination_deg_from_vertical": {
+      "min": 15,
+      "max": 30
+    },
+    "specific_gravity_at_25c": {
+      "min": 1.0268,
+      "max": 1.0413
+    }
+  },
+  "related_evaluation_standards": [
+    {
+      "code": "ASTM D610",
+      "scope": "Evaluating Degree of Rusting on Painted Steel Surfaces (Rust Grades 0-10)"
+    },
+    {
+      "code": "ASTM D1654",
+      "scope": "Evaluation of Painted or Coated Specimens Subjected to Corrosive Environments (Scribe Creep)"
+    },
+    {
+      "code": "ASTM D714",
+      "scope": "Evaluating Degree of Blistering of Paints"
+    },
+    {
+      "code": "ASTM G85",
+      "scope": "Modified Salt Spray (Fog) Testing (Annex A1-A5, e.g., Prohesion / SWAAT)"
+    }
+  ],
+  "astm_d610_rust_grades": [
+    {
+      "grade": 10,
+      "rusted_area_pct": "<= 0.01%"
+    },
+    {
+      "grade": 9,
+      "rusted_area_pct": "> 0.01% to 0.03%"
+    },
+    {
+      "grade": 8,
+      "rusted_area_pct": "> 0.03% to 0.1%"
+    },
+    {
+      "grade": 7,
+      "rusted_area_pct": "> 0.1% to 0.3%"
+    },
+    {
+      "grade": 6,
+      "rusted_area_pct": "> 0.3% to 1.0%"
+    },
+    {
+      "grade": 5,
+      "rusted_area_pct": "> 1.0% to 3.0%"
+    },
+    {
+      "grade": 4,
+      "rusted_area_pct": "> 3.0% to 10.0%"
+    },
+    {
+      "grade": 3,
+      "rusted_area_pct": "> 10.0% to 16.0%"
+    },
+    {
+      "grade": 2,
+      "rusted_area_pct": "> 16.0% to 33.0%"
+    },
+    {
+      "grade": 1,
+      "rusted_area_pct": "> 33.0% to 50.0%"
+    },
+    {
+      "grade": 0,
+      "rusted_area_pct": "> 50.0%"
+    }
+  ]
+}
